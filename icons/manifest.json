@@ -1,381 +1,482 @@
 {
-	"morphs": [
-		{
-			"category": "recessive",
-			"file": "monsoon.png",
-			"genes": {
-				"Monsoon": 2
-			},
-			"itemdefid": 1001,
-			"name": "Monsoon",
-			"price": 7500,
-			"slug": "monsoon"
-		},
-		{
-			"category": "recessive",
-			"file": "sunset.png",
-			"genes": {
-				"Sunset": 2
-			},
-			"itemdefid": 1002,
-			"name": "Sunset",
-			"price": 4000,
-			"slug": "sunset"
-		},
-		{
-			"category": "recessive",
-			"file": "puzzle.png",
-			"genes": {
-				"Puzzle": 2
-			},
-			"itemdefid": 1003,
-			"name": "Puzzle",
-			"price": 2500,
-			"slug": "puzzle"
-		},
-		{
-			"category": "recessive",
-			"file": "desert_ghost.png",
-			"genes": {
-				"Desert Ghost": 2
-			},
-			"itemdefid": 1006,
-			"name": "Desert Ghost",
-			"price": 1500,
-			"slug": "desert_ghost"
-		},
-		{
-			"category": "recessive",
-			"file": "lavender_albino.png",
-			"genes": {
-				"Lavender Albino": 2
-			},
-			"itemdefid": 1007,
-			"name": "Lavender Albino",
-			"price": 1300,
-			"slug": "lavender_albino"
-		},
-		{
-			"category": "recessive",
-			"file": "ultramel.png",
-			"genes": {
-				"Ultramel": 2
-			},
-			"itemdefid": 1005,
-			"name": "Ultramel",
-			"price": 1200,
-			"slug": "ultramel"
-		},
-		{
-			"category": "recessive",
-			"file": "piebald.png",
-			"genes": {
-				"Piebald": 2
-			},
-			"itemdefid": 1008,
-			"name": "Piebald",
-			"price": 1100,
-			"slug": "piebald"
-		},
-		{
-			"category": "recessive",
-			"file": "vpi_axanthic.png",
-			"genes": {
-				"VPI Axanthic": 2
-			},
-			"itemdefid": 1004,
-			"name": "VPI Axanthic",
-			"price": 1000,
-			"slug": "vpi_axanthic"
-		},
-		{
-			"category": "recessive",
-			"file": "clown.png",
-			"genes": {
-				"Clown": 2
-			},
-			"itemdefid": 1010,
-			"name": "Clown",
-			"price": 900,
-			"slug": "clown"
-		},
-		{
-			"category": "recessive",
-			"file": "hypo.png",
-			"genes": {
-				"Hypo": 2
-			},
-			"itemdefid": 1009,
-			"name": "Hypo",
-			"price": 600,
-			"slug": "hypo"
-		},
-		{
-			"category": "recessive",
-			"file": "albino.png",
-			"genes": {
-				"Albino": 2
-			},
-			"itemdefid": 1011,
-			"name": "Albino",
-			"price": 400,
-			"slug": "albino"
-		},
-		{
-			"category": "incdom",
-			"file": "super_cinnamon.png",
-			"genes": {
-				"Cinnamon": 2
-			},
-			"itemdefid": 1031,
-			"name": "Super Cinnamon",
-			"price": 900,
-			"slug": "super_cinnamon"
-		},
-		{
-			"category": "incdom",
-			"file": "spider.png",
-			"genes": {
-				"Spider": 1
-			},
-			"itemdefid": 1013,
-			"name": "Spider",
-			"price": 500,
-			"slug": "spider"
-		},
-		{
-			"category": "incdom",
-			"file": "cinnamon.png",
-			"genes": {
-				"Cinnamon": 1
-			},
-			"itemdefid": 1012,
-			"name": "Cinnamon",
-			"price": 450,
-			"slug": "cinnamon"
-		},
-		{
-			"category": "incdom",
-			"file": "ghi.png",
-			"genes": {
-				"GHI": 1
-			},
-			"itemdefid": 1015,
-			"name": "GHI",
-			"price": 400,
-			"slug": "ghi"
-		},
-		{
-			"category": "incdom",
-			"file": "leopard.png",
-			"genes": {
-				"Leopard": 1
-			},
-			"itemdefid": 1014,
-			"name": "Leopard",
-			"price": 350,
-			"slug": "leopard"
-		},
-		{
-			"category": "incdom",
-			"file": "calico.png",
-			"genes": {
-				"Calico": 1
-			},
-			"itemdefid": 1030,
-			"name": "Calico",
-			"price": 300,
-			"slug": "calico"
-		},
-		{
-			"category": "incdom",
-			"file": "lesser.png",
-			"genes": {
-				"Lesser": 1
-			},
-			"itemdefid": 1019,
-			"name": "Lesser",
-			"price": 275,
-			"slug": "lesser"
-		},
-		{
-			"category": "incdom",
-			"file": "orange_dream.png",
-			"genes": {
-				"Orange Dream": 1
-			},
-			"itemdefid": 1029,
-			"name": "Orange Dream",
-			"price": 250,
-			"slug": "orange_dream"
-		},
-		{
-			"category": "incdom",
-			"file": "spotnose.png",
-			"genes": {
-				"Spotnose": 1
-			},
-			"itemdefid": 1016,
-			"name": "Spotnose",
-			"price": 250,
-			"slug": "spotnose"
-		},
-		{
-			"category": "incdom",
-			"file": "enchi.png",
-			"genes": {
-				"Enchi": 1
-			},
-			"itemdefid": 1017,
-			"name": "Enchi",
-			"price": 250,
-			"slug": "enchi"
-		},
-		{
-			"category": "incdom",
-			"file": "ivory.png",
-			"genes": {
-				"Yellow Belly": 2
-			},
-			"itemdefid": 1032,
-			"name": "Ivory",
-			"price": 240,
-			"slug": "ivory"
-		},
-		{
-			"category": "incdom",
-			"file": "fire.png",
-			"genes": {
-				"Fire": 1
-			},
-			"itemdefid": 1018,
-			"name": "Fire",
-			"price": 225,
-			"slug": "fire"
-		},
-		{
-			"category": "incdom",
-			"file": "super_pastel.png",
-			"genes": {
-				"Pastel": 2
-			},
-			"itemdefid": 1033,
-			"name": "Super Pastel",
-			"price": 200,
-			"slug": "super_pastel"
-		},
-		{
-			"category": "incdom",
-			"file": "pinstripe.png",
-			"genes": {
-				"Pinstripe": 1
-			},
-			"itemdefid": 1020,
-			"name": "Pinstripe",
-			"price": 200,
-			"slug": "pinstripe"
-		},
-		{
-			"category": "incdom",
-			"file": "banana.png",
-			"genes": {
-				"Banana": 1
-			},
-			"itemdefid": 1021,
-			"name": "Banana",
-			"price": 200,
-			"slug": "banana"
-		},
-		{
-			"category": "incdom",
-			"file": "mojave.png",
-			"genes": {
-				"Mojave": 1
-			},
-			"itemdefid": 1022,
-			"name": "Mojave",
-			"price": 175,
-			"slug": "mojave"
-		},
-		{
-			"category": "incdom",
-			"file": "yellow_belly.png",
-			"genes": {
-				"Yellow Belly": 1
-			},
-			"itemdefid": 1023,
-			"name": "Yellow Belly",
-			"price": 120,
-			"slug": "yellow_belly"
-		},
-		{
-			"category": "incdom",
-			"file": "pastel.png",
-			"genes": {
-				"Pastel": 1
-			},
-			"itemdefid": 1024,
-			"name": "Pastel",
-			"price": 100,
-			"slug": "pastel"
-		},
-		{
-			"category": "combo",
-			"file": "pastel_ultramel_monsoon.png",
-			"genes": {
-				"Monsoon": 2,
-				"Pastel": 1,
-				"Ultramel": 2
-			},
-			"itemdefid": 1025,
-			"name": "Pastel Ultramel Monsoon",
-			"price": 26950,
-			"slug": "pastel_ultramel_monsoon"
-		},
-		{
-			"category": "combo",
-			"file": "sunset_ultramel.png",
-			"genes": {
-				"Sunset": 2,
-				"Ultramel": 2
-			},
-			"itemdefid": 1026,
-			"name": "Sunset Ultramel",
-			"price": 9100,
-			"slug": "sunset_ultramel"
-		},
-		{
-			"category": "combo",
-			"file": "pastel_vpi_axanthic.png",
-			"genes": {
-				"Pastel": 1,
-				"VPI Axanthic": 2
-			},
-			"itemdefid": 1027,
-			"name": "Pastel VPI Axanthic",
-			"price": 1925,
-			"slug": "pastel_vpi_axanthic"
-		},
-		{
-			"category": "combo",
-			"file": "blue_eyed_leucistic.png",
-			"genes": {
-				"Lesser": 1,
-				"Mojave": 1
-			},
-			"itemdefid": 1034,
-			"name": "Blue Eyed Leucistic",
-			"price": 788,
-			"slug": "blue_eyed_leucistic"
-		},
-		{
-			"category": "normal",
-			"file": "normal.png",
-			"genes": {},
-			"itemdefid": 1028,
-			"name": "Normal",
-			"price": 75,
-			"slug": "normal"
-		}
-	]
+  "morphs": [
+    {
+      "category": "recessive",
+      "file": "monsoon.png",
+      "genes": {
+        "Monsoon": 2
+      },
+      "itemdefid": 1001,
+      "name": "Monsoon",
+      "price": 7500,
+      "slug": "monsoon"
+    },
+    {
+      "category": "recessive",
+      "file": "sunset.png",
+      "genes": {
+        "Sunset": 2
+      },
+      "itemdefid": 1002,
+      "name": "Sunset",
+      "price": 4000,
+      "slug": "sunset"
+    },
+    {
+      "category": "recessive",
+      "file": "puzzle.png",
+      "genes": {
+        "Puzzle": 2
+      },
+      "itemdefid": 1003,
+      "name": "Puzzle",
+      "price": 2500,
+      "slug": "puzzle"
+    },
+    {
+      "category": "recessive",
+      "file": "desert_ghost.png",
+      "genes": {
+        "Desert Ghost": 2
+      },
+      "itemdefid": 1006,
+      "name": "Desert Ghost",
+      "price": 1500,
+      "slug": "desert_ghost"
+    },
+    {
+      "category": "recessive",
+      "file": "lavender_albino.png",
+      "genes": {
+        "Lavender Albino": 2
+      },
+      "itemdefid": 1007,
+      "name": "Lavender Albino",
+      "price": 1300,
+      "slug": "lavender_albino"
+    },
+    {
+      "category": "recessive",
+      "file": "ultramel.png",
+      "genes": {
+        "Ultramel": 2
+      },
+      "itemdefid": 1005,
+      "name": "Ultramel",
+      "price": 1200,
+      "slug": "ultramel"
+    },
+    {
+      "category": "recessive",
+      "file": "piebald.png",
+      "genes": {
+        "Piebald": 2
+      },
+      "itemdefid": 1008,
+      "name": "Piebald",
+      "price": 1100,
+      "slug": "piebald"
+    },
+    {
+      "category": "recessive",
+      "file": "vpi_axanthic.png",
+      "genes": {
+        "VPI Axanthic": 2
+      },
+      "itemdefid": 1004,
+      "name": "VPI Axanthic",
+      "price": 1000,
+      "slug": "vpi_axanthic"
+    },
+    {
+      "category": "recessive",
+      "file": "clown.png",
+      "genes": {
+        "Clown": 2
+      },
+      "itemdefid": 1010,
+      "name": "Clown",
+      "price": 900,
+      "slug": "clown"
+    },
+    {
+      "category": "recessive",
+      "file": "hypo.png",
+      "genes": {
+        "Hypo": 2
+      },
+      "itemdefid": 1009,
+      "name": "Hypo",
+      "price": 600,
+      "slug": "hypo"
+    },
+    {
+      "category": "recessive",
+      "file": "albino.png",
+      "genes": {
+        "Albino": 2
+      },
+      "itemdefid": 1011,
+      "name": "Albino",
+      "price": 400,
+      "slug": "albino"
+    },
+    {
+      "category": "incdom",
+      "file": "super_cinnamon.png",
+      "genes": {
+        "Cinnamon": 2
+      },
+      "itemdefid": 1031,
+      "name": "Super Cinnamon",
+      "price": 900,
+      "slug": "super_cinnamon"
+    },
+    {
+      "category": "incdom",
+      "file": "spider.png",
+      "genes": {
+        "Spider": 1
+      },
+      "itemdefid": 1013,
+      "name": "Spider",
+      "price": 500,
+      "slug": "spider"
+    },
+    {
+      "category": "incdom",
+      "file": "cinnamon.png",
+      "genes": {
+        "Cinnamon": 1
+      },
+      "itemdefid": 1012,
+      "name": "Cinnamon",
+      "price": 450,
+      "slug": "cinnamon"
+    },
+    {
+      "category": "incdom",
+      "file": "ghi.png",
+      "genes": {
+        "GHI": 1
+      },
+      "itemdefid": 1015,
+      "name": "GHI",
+      "price": 400,
+      "slug": "ghi"
+    },
+    {
+      "category": "incdom",
+      "file": "leopard.png",
+      "genes": {
+        "Leopard": 1
+      },
+      "itemdefid": 1014,
+      "name": "Leopard",
+      "price": 350,
+      "slug": "leopard"
+    },
+    {
+      "category": "incdom",
+      "file": "calico.png",
+      "genes": {
+        "Calico": 1
+      },
+      "itemdefid": 1030,
+      "name": "Calico",
+      "price": 300,
+      "slug": "calico"
+    },
+    {
+      "category": "incdom",
+      "file": "lesser.png",
+      "genes": {
+        "Lesser": 1
+      },
+      "itemdefid": 1019,
+      "name": "Lesser",
+      "price": 275,
+      "slug": "lesser"
+    },
+    {
+      "category": "incdom",
+      "file": "orange_dream.png",
+      "genes": {
+        "Orange Dream": 1
+      },
+      "itemdefid": 1029,
+      "name": "Orange Dream",
+      "price": 250,
+      "slug": "orange_dream"
+    },
+    {
+      "category": "incdom",
+      "file": "spotnose.png",
+      "genes": {
+        "Spotnose": 1
+      },
+      "itemdefid": 1016,
+      "name": "Spotnose",
+      "price": 250,
+      "slug": "spotnose"
+    },
+    {
+      "category": "incdom",
+      "file": "enchi.png",
+      "genes": {
+        "Enchi": 1
+      },
+      "itemdefid": 1017,
+      "name": "Enchi",
+      "price": 250,
+      "slug": "enchi"
+    },
+    {
+      "category": "incdom",
+      "file": "ivory.png",
+      "genes": {
+        "Yellow Belly": 2
+      },
+      "itemdefid": 1032,
+      "name": "Ivory",
+      "price": 240,
+      "slug": "ivory"
+    },
+    {
+      "category": "incdom",
+      "file": "fire.png",
+      "genes": {
+        "Fire": 1
+      },
+      "itemdefid": 1018,
+      "name": "Fire",
+      "price": 225,
+      "slug": "fire"
+    },
+    {
+      "category": "incdom",
+      "file": "super_pastel.png",
+      "genes": {
+        "Pastel": 2
+      },
+      "itemdefid": 1033,
+      "name": "Super Pastel",
+      "price": 200,
+      "slug": "super_pastel"
+    },
+    {
+      "category": "incdom",
+      "file": "pinstripe.png",
+      "genes": {
+        "Pinstripe": 1
+      },
+      "itemdefid": 1020,
+      "name": "Pinstripe",
+      "price": 200,
+      "slug": "pinstripe"
+    },
+    {
+      "category": "incdom",
+      "file": "banana.png",
+      "genes": {
+        "Banana": 1
+      },
+      "itemdefid": 1021,
+      "name": "Banana",
+      "price": 200,
+      "slug": "banana"
+    },
+    {
+      "category": "incdom",
+      "file": "mojave.png",
+      "genes": {
+        "Mojave": 1
+      },
+      "itemdefid": 1022,
+      "name": "Mojave",
+      "price": 175,
+      "slug": "mojave"
+    },
+    {
+      "category": "incdom",
+      "file": "yellow_belly.png",
+      "genes": {
+        "Yellow Belly": 1
+      },
+      "itemdefid": 1023,
+      "name": "Yellow Belly",
+      "price": 120,
+      "slug": "yellow_belly"
+    },
+    {
+      "category": "incdom",
+      "file": "pastel.png",
+      "genes": {
+        "Pastel": 1
+      },
+      "itemdefid": 1024,
+      "name": "Pastel",
+      "price": 100,
+      "slug": "pastel"
+    },
+    {
+      "category": "combo",
+      "file": "pastel_ultramel_monsoon.png",
+      "genes": {
+        "Monsoon": 2,
+        "Pastel": 1,
+        "Ultramel": 2
+      },
+      "itemdefid": 1025,
+      "name": "Pastel Ultramel Monsoon",
+      "price": 26950,
+      "slug": "pastel_ultramel_monsoon"
+    },
+    {
+      "category": "combo",
+      "file": "sunset_ultramel.png",
+      "genes": {
+        "Sunset": 2,
+        "Ultramel": 2
+      },
+      "itemdefid": 1026,
+      "name": "Sunset Ultramel",
+      "price": 9100,
+      "slug": "sunset_ultramel"
+    },
+    {
+      "category": "combo",
+      "file": "pastel_vpi_axanthic.png",
+      "genes": {
+        "Pastel": 1,
+        "VPI Axanthic": 2
+      },
+      "itemdefid": 1027,
+      "name": "Pastel VPI Axanthic",
+      "price": 1925,
+      "slug": "pastel_vpi_axanthic"
+    },
+    {
+      "category": "combo",
+      "file": "blue_eyed_leucistic.png",
+      "genes": {
+        "Lesser": 1,
+        "Mojave": 1
+      },
+      "itemdefid": 1034,
+      "name": "Blue Eyed Leucistic",
+      "price": 788,
+      "slug": "blue_eyed_leucistic"
+    },
+    {
+      "category": "normal",
+      "file": "normal.png",
+      "genes": {},
+      "itemdefid": 1028,
+      "name": "Normal",
+      "price": 75,
+      "slug": "normal"
+    },
+    {
+      "category": "recessive",
+      "file": "genetic_stripe.png",
+      "genes": {
+        "Genetic Stripe": 2
+      },
+      "itemdefid": 1040,
+      "name": "Genetic Stripe",
+      "price": 1800,
+      "slug": "genetic_stripe"
+    },
+    {
+      "category": "incdom",
+      "file": "black_eyed_leucistic.png",
+      "genes": {
+        "Fire": 2
+      },
+      "itemdefid": 1041,
+      "name": "Black Eyed Leucistic",
+      "price": 850,
+      "slug": "black_eyed_leucistic"
+    },
+    {
+      "category": "incdom",
+      "file": "champagne.png",
+      "genes": {
+        "Champagne": 1
+      },
+      "itemdefid": 1036,
+      "name": "Champagne",
+      "price": 550,
+      "slug": "champagne"
+    },
+    {
+      "category": "incdom",
+      "file": "acid.png",
+      "genes": {
+        "Acid": 1
+      },
+      "itemdefid": 1039,
+      "name": "Acid",
+      "price": 425,
+      "slug": "acid"
+    },
+    {
+      "category": "incdom",
+      "file": "mystic.png",
+      "genes": {
+        "Mystic": 1
+      },
+      "itemdefid": 1038,
+      "name": "Mystic",
+      "price": 350,
+      "slug": "mystic"
+    },
+    {
+      "category": "incdom",
+      "file": "bamboo.png",
+      "genes": {
+        "Bamboo": 1
+      },
+      "itemdefid": 1037,
+      "name": "Bamboo",
+      "price": 325,
+      "slug": "bamboo"
+    },
+    {
+      "category": "incdom",
+      "file": "black_pastel.png",
+      "genes": {
+        "Black Pastel": 1
+      },
+      "itemdefid": 1035,
+      "name": "Black Pastel",
+      "price": 300,
+      "slug": "black_pastel"
+    },
+    {
+      "category": "combo",
+      "file": "8-ball.png",
+      "genes": {
+        "Black Pastel": 1,
+        "Cinnamon": 1
+      },
+      "itemdefid": 1042,
+      "name": "8-Ball",
+      "price": 1150,
+      "slug": "8-ball"
+    },
+    {
+      "category": "combo",
+      "file": "mystic_potion.png",
+      "genes": {
+        "Mojave": 1,
+        "Mystic": 1
+      },
+      "itemdefid": 1043,
+      "name": "Mystic Potion",
+      "price": 1100,
+      "slug": "mystic_potion"
+    }
+  ]
 }
